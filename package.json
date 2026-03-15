@@ -1,0 +1,17 @@
+{
+  "name": "book_assi",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+"start:dev": "node --watch src/main.js"
+  },
+  "type":"module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.3.0"
+  }
+}
